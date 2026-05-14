@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community — EmPATH Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <hr class="brand-line" style="position:fixed;top:0;z-index:1001;margin:0;">
+
+  <header class="site-header" style="top:4px;">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">E</div>
+        EmPATH <span>Community</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="community.html" class="active">Community</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li class="nav-cta"><a href="index.html#pricing" class="btn btn-primary btn-sm">Join Now</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <span class="section-label">Members Only</span>
+      <h1>Community Board</h1>
+      <p>Ask questions, share resources, and connect with EmPATH professionals nationwide.</p>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top:40px;">
+    <div class="container">
+      <div class="community-layout">
+
+        <!-- Sidebar -->
+        <aside class="community-sidebar">
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Categories</h3>
+            </div>
+            <div class="dash-card-body" style="padding:12px;">
+              <ul class="category-list">
+                <li><a href="#" class="active"><span class="category-dot" style="background:var(--color-primary)"></span> All Posts</a></li>
+                <li><a href="#"><span class="category-dot" style="background:var(--color-secondary)"></span> Unit Design</a></li>
+                <li><a href="#"><span class="category-dot" style="background:var(--color-secondary)"></span> Clinical Practice</a></li>
+                <li><a href="#"><span class="category-dot" style="background:var(--color-teal)"></span> Operations</a></li>
+                <li><a href="#"><span class="category-dot" style="background:var(--color-lavender)"></span> Staffing</a></li>
+                <li><a href="#"><span class="category-dot" style="background:var(--color-sage)"></span> Research</a></li>
+                <li><a href="#"><span class="category-dot" style="background:var(--color-warm)"></span> Vendor Reviews</a></li>
+                <li><a href="#"><span class="category-dot" style="background:var(--color-primary)"></span> Office Hours</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="dash-card" style="margin-top:16px;">
+            <div class="dash-card-header">
+              <h3>Quick Links</h3>
+            </div>
+            <div class="dash-card-body" style="padding:12px;">
+              <ul class="category-list">
+                <li><a href="#">Resource Library</a></li>
+                <li><a href="events.html">Upcoming Events</a></li>
+                <li><a href="#">Member Directory</a></li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+          <!-- Create Post -->
+          <div class="create-post-card">
+            <h3>Start a Discussion</h3>
+            <form onsubmit="event.preventDefault();">
+              <div class="form-group" style="margin-bottom:12px;">
+                <input type="text" placeholder="What's on your mind?" style="font-size:1rem;">
+              </div>
+              <div style="display:flex; gap:10px; justify-content:space-between; align-items:center; flex-wrap:wrap;">
+                <div style="display:flex; gap:8px;">
+                  <select style="padding:8px 12px; border:1px solid var(--color-border); border-radius:var(--radius-md); font-size:0.85rem; color:var(--color-text-muted); background:#fff;">
+                    <option>Select Category...</option>
+                    <option>Unit Design</option>
+                    <option>Clinical Practice</option>
+                    <option>Operations</option>
+                    <option>Staffing</option>
+                    <option>Research</option>
+                    <option>Vendor Reviews</option>
+                    <option>Office Hours</option>
+                  </select>
+                </div>
+                <button class="btn btn-primary btn-sm">Post</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Posts -->
+          <ul class="post-list">
+            <li class="post-item">
+              <div class="post-header">
+                <div class="post-avatar">SZ</div>
+                <div class="post-meta">
+                  <strong>Dr. Scott Zeller</strong> <span class="member-badge badge-premium">Expert</span> &middot; 2 hours ago &middot; <span style="color:var(--color-primary)">Clinical Practice</span>
+                </div>
+              </div>
+              <h4>New Evidence on 23-Hour Observation Protocols</h4>
+              <p class="post-excerpt">Wanted to share a recent study published in Psychiatric Services that validates the 23-hour stabilization window. The data across 14 sites shows consistent stabilization rates above 70%, which aligns with what we've been seeing. I'll break down the key findings at next month's office hours, but wanted to get the conversation started here...</p>
+              <div class="post-footer">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                  24
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  12 replies
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  89 views
+                </span>
+              </div>
+            </li>
+
+            <li class="post-item">
+              <div class="post-header">
+                <div class="post-avatar" style="background:linear-gradient(135deg, #4C5CA8, #3A4A8C);">ML</div>
+                <div class="post-meta">
+                  <strong>Dr. Maria Lopez</strong> <span class="member-badge badge-org">Organization</span> &middot; 5 hours ago &middot; <span style="color:var(--color-secondary)">Unit Design</span>
+                </div>
+              </div>
+              <h4>Lighting solutions that actually work — what are you using?</h4>
+              <p class="post-excerpt">We're renovating our EmPATH space and the lighting vendor we originally contracted with isn't meeting our therapeutic environment requirements. Looking for recommendations from anyone who has found circadian-friendly lighting that is also durable enough for a clinical setting. Budget is about $40K for 16 rooms.</p>
+              <div class="post-footer">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                  18
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  9 replies
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  67 views
+                </span>
+              </div>
+            </li>
+
+            <li class="post-item">
+              <div class="post-header">
+                <div class="post-avatar" style="background:linear-gradient(135deg, #58BCB8, #3A9B9C);">JR</div>
+                <div class="post-meta">
+                  <strong>James Rivera, RN</strong> <span class="member-badge badge-individual">Individual</span> &middot; 1 day ago &middot; <span style="color:var(--color-teal)">Operations</span>
+                </div>
+              </div>
+              <h4>Shift handoff protocols — reducing information loss</h4>
+              <p class="post-excerpt">Our unit has been struggling with inconsistent handoffs between nursing shifts, especially around patients in active de-escalation. We tried SBAR but it doesn't quite fit the EmPATH context. Has anyone developed a modified handoff tool specific to psychiatric emergency observation?</p>
+              <div class="post-footer">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                  31
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  15 replies
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  104 views
+                </span>
+              </div>
+            </li>
+
+            <li class="post-item">
+              <div class="post-header">
+                <div class="post-avatar" style="background:linear-gradient(135deg, #6CC488, #4AAF6A);">AP</div>
+                <div class="post-meta">
+                  <strong>Amanda Park, LCSW</strong> <span class="member-badge badge-individual">Individual</span> &middot; 1 day ago &middot; <span style="color:var(--color-sage)">Research</span>
+                </div>
+              </div>
+              <h4>Measuring patient satisfaction in EmPATH — validated instruments?</h4>
+              <p class="post-excerpt">We're looking to standardize our patient satisfaction measurement but Press Ganey doesn't have an EmPATH-specific module. Does anyone have a validated survey instrument specifically designed for psychiatric emergency observation settings? We'd love to benchmark against other units.</p>
+              <div class="post-footer">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                  14
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  7 replies
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  52 views
+                </span>
+              </div>
+            </li>
+
+            <li class="post-item">
+              <div class="post-header">
+                <div class="post-avatar" style="background:linear-gradient(135deg, #5EACDF, #4A8CBF);">KW</div>
+                <div class="post-meta">
+                  <strong>Karen Washington, MBA</strong> <span class="member-badge badge-org">Organization</span> &middot; 2 days ago &middot; <span style="color:var(--color-teal)">Vendor Reviews</span>
+                </div>
+              </div>
+              <h4>Review: Anti-ligature furniture from SafeWard (positive experience)</h4>
+              <p class="post-excerpt">We completed our furnishing project with SafeWard three months ago and I wanted to share our experience for anyone in the selection process. Overall: excellent quality, good lead times, and their team was responsive to customization requests. Details and photos below...</p>
+              <div class="post-footer">
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                  22
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  11 replies
+                </span>
+                <span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  143 views
+                </span>
+              </div>
+            </li>
+          </ul>
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <hr class="brand-line-thin" style="margin:0 0 40px 0;">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-mark">E</div>
+            EmPATH <span>Community</span>
+          </a>
+          <p>A membership community for psychiatric emergency care professionals, powered by Inflect Health and the EmPATH Consulting team.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="community.html">Community</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="https://empathunits.com" target="_blank">EmPATH Consulting</a></li>
+            <li><a href="https://empathunits.com/empath-summit/" target="_blank">EmPATH Summit 2026</a></li>
+            <li><a href="https://empathunits.com/articles/" target="_blank">Articles</a></li>
+            <li><a href="https://empathunits.com/contact-us" target="_blank">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 EmPATH Consulting. All rights reserved.</span>
+        <div class="footer-powered">
+          Powered by <strong style="color:rgba(255,255,255,0.6)">Inflect Health</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('login')">&times;</button>
+      <h2>Welcome Back</h2>
+      <p class="subtitle">Sign in to participate in the community.</p>
+      <form id="loginForm" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input type="email" id="loginEmail" required placeholder="jane.smith@hospital.org">
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" required placeholder="Your password">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Sign In</button>
+      </form>
+      <div class="modal-footer">
+        New here? <a href="index.html#pricing">Create an account</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
