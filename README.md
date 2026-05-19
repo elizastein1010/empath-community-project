@@ -1,6 +1,14 @@
 # EmPATH Community Project
 
-A membership platform for professionals working in behavioral health emergency care — clinicians, health system administrators, vendors, designers, and architects connected through the EmPATH Summit community.
+The year-round membership platform for the EmPATH community — the national network of professionals transforming behavioral health emergency care.
+
+## About EmPATH
+
+**EmPATH (Emergency Psychiatric Assessment, Treatment, and Healing)** units are specialized hospital observation environments that replace chaotic ER psychiatric boarding with calm, therapeutic settings. Created by Dr. Scott Zeller at Vituity, the model has launched at 60+ hospitals nationwide — stabilizing 75% of patients within 24 hours and reducing restraint use to less than 1%.
+
+This platform extends the [EmPATH Summit](https://empathsummit.com) into a persistent community: a place for clinicians, health system administrators, architects, designers, vendors, and policymakers to connect, learn, and collaborate between annual gatherings.
+
+**Built by [Inflect Health](https://inflect.health)** (Vituity's innovation arm) and [EmPATH Consulting](https://empathunits.com).
 
 ## Tech Stack
 
@@ -86,12 +94,7 @@ npx serve .
 
 ## Development Workflow
 
-All changes go through pull requests:
-
-1. Create a feature branch from `main`
-2. Make changes and commit
-3. Open a PR — 1 approval required
-4. Merge to `main`
+All changes go through pull requests on the `main` branch. See `CLAUDE.md` for full project context, brand guidelines, and detailed development instructions.
 
 ## Roadmap
 
