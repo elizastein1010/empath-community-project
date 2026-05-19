@@ -114,4 +114,4 @@ All changes go through pull requests on the `main` branch. See `CLAUDE.md` for f
 | Name | Role |
 |---|---|
 | Eliza Stein | Clinical Strategy Consultant, inflect.health |
-| Jon Christensen | Collaborator |
+| Jamie Christensen | Developer / Engineer |

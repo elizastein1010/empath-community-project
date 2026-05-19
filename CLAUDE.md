@@ -53,7 +53,7 @@ The 2nd Annual EmPATH Summit was held **May 12-13, 2026** at the **Hyatt Regency
 ## Who Maintains This Project
 
 - **Eliza Stein** (SteinE_Vituity on GitHub) — Clinical Strategy Consultant at Inflect Health. MSN, CNL, RN. Non-technical product owner — she drives content, clinical strategy, and product decisions. Claude Code handles all technical implementation, git workflows, PR creation/review/merge.
-- **Jon Christensen** (christensenj_Vituity on GitHub) — Collaborator
+- **Jamie Christensen** (christensenj_Vituity on GitHub) — Developer / Engineer
 
 ## Development Workflow
 
