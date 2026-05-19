@@ -51,6 +51,14 @@ export default function Footer() {
               </li>
               <li className="mb-2">
                 <Link
+                  href="/vendors"
+                  className="text-white/50 text-sm hover:text-white"
+                >
+                  Vendors
+                </Link>
+              </li>
+              <li className="mb-2">
+                <Link
                   href="/dashboard"
                   className="text-white/50 text-sm hover:text-white"
                 >

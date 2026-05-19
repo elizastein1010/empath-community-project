@@ -1,20 +1,11 @@
 "use client";
 
-import { useState } from "react";
-import AuthGate from "@/components/AuthGate";
-import Modal from "@/components/Modal";
-
 export default function CommunityPage() {
-  const [showLogin, setShowLogin] = useState(false);
-
   return (
     <>
-      {/* Auth Gate */}
-      <AuthGate message="Sign in to access the EmPATH Community discussion board. Not a member yet? Join today to connect with behavioral health emergency professionals nationwide." />
-
       <div className="page-header">
         <div className="mx-auto max-w-[var(--max-width)] px-6">
-          <span className="section-label">Members Only</span>
+          <span className="section-label">Community</span>
           <h1>Community Board</h1>
           <p className="text-[color:var(--color-text-muted)] mb-0">
             Ask questions, share resources, and connect with EmPATH professionals nationwide.
@@ -506,7 +497,7 @@ export default function CommunityPage() {
                       <a href="#">Member Directory</a>
                     </li>
                     <li>
-                      <a href="#">Vendor Directory</a>
+                      <a href="/vendors">Vendor Directory</a>
                     </li>
                     <li>
                       <a href="#">Monthly Newsletter</a>
@@ -640,8 +631,6 @@ export default function CommunityPage() {
         </div>
       </section>
 
-      {/* Login Modal */}
-      {showLogin && <Modal type="login" onClose={() => setShowLogin(false)} />}
     </>
   );
 }

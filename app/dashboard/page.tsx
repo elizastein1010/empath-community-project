@@ -1,17 +1,8 @@
-"use client";
-
-import { useState } from "react";
 import Link from "next/link";
-import AuthGate from "@/components/AuthGate";
-import Modal from "@/components/Modal";
 
 export default function DashboardPage() {
-  const [showLogin, setShowLogin] = useState(false);
-
   return (
     <>
-      {/* Auth Gate */}
-      <AuthGate message="Sign in to access your EmPATH Community dashboard, CME credits, and membership details." />
 
       <div className="page-header">
         <div
@@ -261,7 +252,6 @@ export default function DashboardPage() {
         </div>
       </section>
 
-      {showLogin && <Modal type="login" onClose={() => setShowLogin(false)} />}
     </>
   );
 }

@@ -19,6 +19,7 @@ export default function Header() {
     { href: "/", label: "Home" },
     { href: "/events", label: "Events" },
     { href: "/community", label: "Community" },
+    { href: "/vendors", label: "Vendors" },
     { href: "/dashboard", label: "Dashboard" },
   ];
 
