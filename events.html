@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Events — EmPATH Community</title>
+  <title>Events — EmPATH Community | Behavioral Health Emergency Education</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Arima:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 </head>
 <body>
 
@@ -16,7 +17,7 @@
   <header class="site-header" style="top:4px;">
     <div class="header-inner">
       <a href="index.html" class="logo">
-        <div class="logo-mark">E</div>
+        <div class="logo-mark"><img src="images/empath-logo.png" alt="EmPATH"></div>
         EmPATH <span>Community</span>
       </a>
       <nav>
@@ -25,7 +26,7 @@
           <li><a href="events.html" class="active">Events</a></li>
           <li><a href="community.html">Community</a></li>
           <li><a href="dashboard.html">Dashboard</a></li>
-          <li class="nav-cta"><a href="index.html#pricing" class="btn btn-primary btn-sm">Join Now</a></li>
+          <li class="nav-cta"><a href="index.html#pricing" class="btn btn-accent btn-sm">Join Now</a></li>
         </ul>
       </nav>
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
@@ -36,102 +37,11 @@
 
   <div class="page-header">
     <div class="container">
-      <span class="section-label">Events &amp; Office Hours</span>
+      <span class="section-label">Events &amp; Education</span>
       <h1>Learn, Connect, Grow</h1>
-      <p>Office hours with Dr. Zeller, exclusive workshops, and member-only educational events.</p>
+      <p>CME/CE-accredited workshops, webinars, and masterclasses — exclusive member-only educational events for EmPATH and behavioral health emergency professionals.</p>
     </div>
   </div>
-
-  <!-- Upcoming Office Hours -->
-  <section class="section">
-    <div class="container">
-      <div class="section-header" style="text-align:left; margin:0 0 32px; max-width:100%;">
-        <span class="section-label">Monthly</span>
-        <h2>Office Hours with Dr. Scott Zeller</h2>
-        <p style="max-width:100%">Bring your questions on unit design, operations, staffing, clinical protocols, and more. Sessions are live and interactive.</p>
-      </div>
-
-      <div class="events-grid">
-        <div class="event-card">
-          <div class="event-card-banner banner-office">
-            <div style="text-align:center;">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              <div style="font-size:0.85rem; opacity:0.8;">OFFICE HOURS</div>
-            </div>
-          </div>
-          <div class="event-card-body">
-            <span class="event-tag tag-office-hours">Office Hours</span>
-            <h3>June Office Hours: Unit Design Q&A</h3>
-            <p>Open Q&A on physical space design, therapeutic environment best practices, and layout optimization for patient flow.</p>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-              June 12, 2026 — 12:00 PM ET
-            </div>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 10l-4 4l-2-2"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
-              Virtual (Zoom) — 60 minutes
-            </div>
-          </div>
-          <div class="event-card-footer">
-            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
-            <a href="#" class="btn btn-primary btn-sm" onclick="openModal('login'); return false;">RSVP</a>
-          </div>
-        </div>
-
-        <div class="event-card">
-          <div class="event-card-banner banner-office">
-            <div style="text-align:center;">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              <div style="font-size:0.85rem; opacity:0.8;">OFFICE HOURS</div>
-            </div>
-          </div>
-          <div class="event-card-body">
-            <span class="event-tag tag-office-hours">Office Hours</span>
-            <h3>July Office Hours: Staffing Models</h3>
-            <p>Discussion on optimal staffing ratios, multidisciplinary team structures, and staff wellness in EmPATH environments.</p>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-              July 10, 2026 — 12:00 PM ET
-            </div>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 10l-4 4l-2-2"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
-              Virtual (Zoom) — 60 minutes
-            </div>
-          </div>
-          <div class="event-card-footer">
-            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
-            <a href="#" class="btn btn-primary btn-sm" onclick="openModal('login'); return false;">RSVP</a>
-          </div>
-        </div>
-
-        <div class="event-card">
-          <div class="event-card-banner banner-office">
-            <div style="text-align:center;">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              <div style="font-size:0.85rem; opacity:0.8;">OFFICE HOURS</div>
-            </div>
-          </div>
-          <div class="event-card-body">
-            <span class="event-tag tag-office-hours">Office Hours</span>
-            <h3>August Office Hours: Open Topic</h3>
-            <p>Members choose the topic. Submit your questions and vote on discussion themes in the community board.</p>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-              August 14, 2026 — 12:00 PM ET
-            </div>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 10l-4 4l-2-2"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
-              Virtual (Zoom) — 60 minutes
-            </div>
-          </div>
-          <div class="event-card-footer">
-            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
-            <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- Educational Events -->
   <section class="section section-alt">
@@ -143,58 +53,8 @@
       </div>
 
       <div class="events-grid">
-        <div class="event-card">
-          <div class="event-card-banner banner-education">
-            <div style="text-align:center;">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-              <div style="font-size:0.85rem; opacity:0.8;">MASTERCLASS</div>
-            </div>
-          </div>
-          <div class="event-card-body">
-            <span class="event-tag tag-education">Masterclass</span>
-            <h3>De-escalation in the Emergency Setting</h3>
-            <p>Evidence-based techniques for verbal de-escalation, trauma-informed care approaches, and creating safe environments for both patients and staff.</p>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-              June 26, 2026 — 1:00 PM ET
-            </div>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              90 minutes + recording
-            </div>
-          </div>
-          <div class="event-card-footer">
-            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
-            <a href="#" class="btn btn-primary btn-sm" onclick="openModal('login'); return false;">Register</a>
-          </div>
-        </div>
 
-        <div class="event-card">
-          <div class="event-card-banner banner-webinar">
-            <div style="text-align:center;">
-              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
-              <div style="font-size:0.85rem; opacity:0.8;">WEBINAR</div>
-            </div>
-          </div>
-          <div class="event-card-body">
-            <span class="event-tag tag-webinar">Webinar</span>
-            <h3>Pediatric &amp; Adolescent EmPATH Considerations</h3>
-            <p>Special considerations for younger populations, family involvement strategies, and age-appropriate therapeutic environment design.</p>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-              July 24, 2026 — 2:00 PM ET
-            </div>
-            <div class="event-detail-row">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              60 minutes + Q&A
-            </div>
-          </div>
-          <div class="event-card-footer">
-            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
-            <a href="#" class="btn btn-primary btn-sm" onclick="openModal('login'); return false;">Register</a>
-          </div>
-        </div>
-
+        <!-- July 2026 -->
         <div class="event-card">
           <div class="event-card-banner banner-education">
             <div style="text-align:center;">
@@ -204,15 +64,81 @@
           </div>
           <div class="event-card-body">
             <span class="event-tag tag-education">Workshop</span>
-            <h3>Measuring EmPATH Outcomes: Data That Matters</h3>
-            <p>How to track and report key metrics — throughput, restraint rates, patient satisfaction, and financial performance — to build your case for leadership.</p>
+            <h3>Beyond the Screening Tool: CAMS-BI and Modern Suicide Risk Assessment</h3>
+            <p>Standard screens catch numbers — CAMS-BI catches people. Learn how the Collaborative Assessment and Management of Suicidality Brief Intervention is changing how emergency and behavioral health teams approach suicide risk, safety planning, and therapeutic engagement in real time.</p>
             <div class="event-detail-row">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-              August 28, 2026 — 1:00 PM ET
+              July 17, 2026 — 1:00 PM ET
             </div>
             <div class="event-detail-row">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              120 minutes, hands-on
+              90 minutes + recording
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.5 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="openModal('login'); return false;">Register</a>
+          </div>
+        </div>
+
+        <!-- August 2026 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-webinar">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">WEBINAR</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-webinar">Webinar</span>
+            <h3>From Call to Calm: 988, the Crisis Continuum, and the Role of EmPATH</h3>
+            <p>Someone calls 988 — then what? Trace the full crisis continuum from first contact through mobile response, crisis stabilization, and EmPATH. Learn where the gaps are, how the pieces connect, and what your program needs to build seamless handoffs.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              August 20, 2026 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              60 minutes + Q&amp;A
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.0 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-primary btn-sm" onclick="openModal('login'); return false;">Register</a>
+          </div>
+        </div>
+
+        <!-- September 2026 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-education">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">WORKSHOP</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-education">Workshop</span>
+            <h3>Show Me the Numbers: The Data That Proves EmPATH Value</h3>
+            <p>Not all data moves the needle. Learn which metrics actually convince leadership and payers — boarding reduction, throughput, restraint rates, patient outcomes, and the financial story. Walk away with a framework for collecting, tracking, and presenting data that drives decisions.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              September 17, 2026 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              90 minutes, hands-on
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.5 CME/CE credits
             </div>
           </div>
           <div class="event-card-footer">
@@ -220,13 +146,200 @@
             <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
           </div>
         </div>
+
+        <!-- October 2026 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-education">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">WORKSHOP</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-education">Workshop</span>
+            <h3>Behind the Doors: Real Solutions to the Hardest Operational Problems</h3>
+            <p>The brochure version of EmPATH is easy. Running one is not. Staffing at 2 AM, flow bottlenecks, safety incidents, boarding pressure from the ED, inpatient beds that don't exist — hear real solutions from programs that have figured it out.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              October 15, 2026 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              90 minutes + recording
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.5 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- November 2026 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-webinar">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">WEBINAR</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-webinar">Webinar</span>
+            <h3>EPI Explained: A New Framework for Emergency Behavioral Health</h3>
+            <p>Emergency Psychiatric Intervention is reshaping how we think about acute behavioral health care. Understand the EPI framework, how it differs from traditional ED approaches, and what it means for your program — whether you're running an EmPATH unit, a crisis center, or a general ED.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              November 19, 2026 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              60 minutes + Q&amp;A
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.0 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- December 2026 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-education">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">WORKSHOP</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-education">Workshop</span>
+            <h3>The Hard Calls: Ethics at the Intersection of Safety and Autonomy</h3>
+            <p>When does keeping someone safe cross the line into taking away their rights? Involuntary holds, restraint decisions, capacity questions, and the policies that shape them. An honest conversation about the ethical tensions every behavioral health emergency program faces.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              December 10, 2026 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              90 minutes + recording
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.5 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- January 2027 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-education">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">MASTERCLASS</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-education">Masterclass</span>
+            <h3>Built to Heal: Design Principles That Transform Your ED or BH Space</h3>
+            <p>Space is treatment. The evidence is clear — therapeutic lighting, sensory design, anti-ligature standards, sight lines, and flow optimization directly impact outcomes. Whether you're renovating an ED, launching a BH unit, or rethinking a crisis space, this masterclass gives you the design playbook.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              January 21, 2027 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              90 minutes + recording
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.5 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- February 2027 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-webinar">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">WEBINAR</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-webinar">Webinar</span>
+            <h3>The Silver Crisis: Geriatric Behavioral Health in the Emergency Setting</h3>
+            <p>Older adults are the fastest-growing population in behavioral health emergencies — and the most medically complex. Delirium vs. psychosis, polypharmacy traps, cognitive impairment, and why your standard approach may be missing the diagnosis entirely.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              February 18, 2027 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              60 minutes + Q&amp;A
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.0 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- March 2027 -->
+        <div class="event-card">
+          <div class="event-card-banner banner-webinar">
+            <div style="text-align:center;">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin-bottom:8px;"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+              <div style="font-size:0.85rem; opacity:0.8;">WEBINAR</div>
+            </div>
+          </div>
+          <div class="event-card-body">
+            <span class="event-tag tag-webinar">Webinar</span>
+            <h3>Small Patients, High Stakes: Pediatric Behavioral Health Emergencies — with Vera</h3>
+            <p>Kids are not small adults — and the surge in pediatric behavioral health emergencies demands a different playbook. Guest expert Vera covers age-appropriate de-escalation, family dynamics in crisis, developmental considerations, and how to design spaces that don't traumatize the patients you're trying to help.</p>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              March 18, 2027 — 1:00 PM ET
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              60 minutes + Q&amp;A
+            </div>
+            <div class="event-detail-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+              1.0 CME/CE credits
+            </div>
+          </div>
+          <div class="event-card-footer">
+            <span style="font-size:0.82rem; color:var(--color-text-muted);">All Members</span>
+            <a href="#" class="btn btn-outline btn-sm">Coming Soon</a>
+          </div>
+        </div>
+
       </div>
 
       <!-- Summit Discount Banner -->
       <div class="discount-banner">
         <div>
           <h3>EmPATH Summit 2026 — Member Discount</h3>
-          <p>As a member, you receive 15–30% off registration for the 2nd Annual EmPATH Summit. The premier national gathering for psychiatric emergency care professionals.</p>
+          <p>As a member, you receive 15–30% off registration for the 2nd Annual EmPATH Summit. The premier national gathering for behavioral health and emergency care professionals.</p>
         </div>
         <a href="https://empathunits.com/empath-summit/" target="_blank" class="btn btn-white btn-lg" style="flex-shrink:0;">View Summit Details</a>
       </div>
@@ -239,7 +352,7 @@
       <div class="section-header" style="text-align:left; margin:0 0 32px; max-width:100%;">
         <span class="section-label">On Demand</span>
         <h2>Past Event Recordings</h2>
-        <p style="max-width:100%">Missed a session? All educational events and select office hours are recorded and available to members.</p>
+        <p style="max-width:100%">Missed a session? All educational events are recorded and available to members. CME/CE credits can be earned from on-demand recordings.</p>
       </div>
       <div class="resource-grid">
         <div class="resource-card">
@@ -248,7 +361,7 @@
           </div>
           <div>
             <h4>Getting Started with EmPATH: From Concept to Opening Day</h4>
-            <p>Masterclass — May 2026 — 94 min</p>
+            <p>Masterclass — May 2026 — 94 min — 1.5 CME/CE</p>
           </div>
         </div>
         <div class="resource-card">
@@ -257,7 +370,7 @@
           </div>
           <div>
             <h4>Reducing Restraint Use: Clinical Strategies That Work</h4>
-            <p>Webinar — April 2026 — 62 min</p>
+            <p>Webinar — April 2026 — 62 min — 1.0 CME/CE</p>
           </div>
         </div>
         <div class="resource-card">
@@ -265,8 +378,8 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
           </div>
           <div>
-            <h4>May Office Hours Recap: Payer Contracting for Behavioral Health</h4>
-            <p>Office Hours — May 2026 — 58 min</p>
+            <h4>Payer Contracting for Behavioral Health Emergency Programs</h4>
+            <p>Webinar — May 2026 — 58 min — 1.0 CME/CE</p>
           </div>
         </div>
       </div>
@@ -280,10 +393,10 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <div class="logo-mark">E</div>
+            <div class="logo-mark"><img src="images/empath-logo.png" alt="EmPATH"></div>
             EmPATH <span>Community</span>
           </a>
-          <p>A membership community for psychiatric emergency care professionals, powered by Inflect Health and the EmPATH Consulting team.</p>
+          <p>A membership community for behavioral health emergency professionals — from EmPATH units and emergency departments to crisis stabilization programs. Powered by EmPATH Consulting.</p>
         </div>
         <div class="footer-col">
           <h4>Platform</h4>
@@ -315,7 +428,7 @@
       <div class="footer-bottom">
         <span>&copy; 2026 EmPATH Consulting. All rights reserved.</span>
         <div class="footer-powered">
-          Powered by <strong style="color:rgba(255,255,255,0.6)">Inflect Health</strong>
+          Powered by <strong style="color:rgba(255,255,255,0.6)">EmPATH Consulting</strong>
         </div>
       </div>
     </div>
@@ -345,5 +458,8 @@
   </div>
 
   <script src="js/app.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/events.js"></script>
 </body>
 </html>

@@ -6,17 +6,31 @@
   <title>Dashboard — EmPATH Community</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Arima:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 </head>
 <body>
+
+  <!-- Auth Gate -->
+  <div id="authGate" class="auth-gate" style="display:none;">
+    <div class="auth-gate-content">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="1.5" style="margin-bottom:16px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <h2 class="gate-title">Members Only</h2>
+      <p class="gate-message">Sign in to access your EmPATH Community dashboard, CME credits, and membership details.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;">
+        <a href="#" class="btn btn-primary gate-cta" onclick="openModal('login'); return false;">Sign In</a>
+        <a href="index.html#pricing" class="btn btn-outline">View Plans</a>
+      </div>
+    </div>
+  </div>
 
   <hr class="brand-line" style="position:fixed;top:0;z-index:1001;margin:0;">
 
   <header class="site-header" style="top:4px;">
     <div class="header-inner">
       <a href="index.html" class="logo">
-        <div class="logo-mark">E</div>
+        <div class="logo-mark"><img src="images/empath-logo.png" alt="EmPATH"></div>
         EmPATH <span>Community</span>
       </a>
       <nav>
@@ -25,7 +39,7 @@
           <li><a href="events.html">Events</a></li>
           <li><a href="community.html">Community</a></li>
           <li><a href="dashboard.html" class="active">Dashboard</a></li>
-          <li class="nav-cta"><a href="index.html#pricing" class="btn btn-primary btn-sm">Join Now</a></li>
+          <li class="nav-cta"><a href="index.html#pricing" class="btn btn-accent btn-sm">Join Now</a></li>
         </ul>
       </nav>
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation">
@@ -66,9 +80,9 @@
           <div class="stat-detail">3 available seats</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">Events Attended</div>
-          <div class="stat-value">12</div>
-          <div class="stat-detail">Since joining</div>
+          <div class="stat-label">CME/CE Credits</div>
+          <div class="stat-value">14.5</div>
+          <div class="stat-detail">Earned this year</div>
         </div>
         <div class="stat-card">
           <div class="stat-label">Summit Discount</div>
@@ -92,35 +106,35 @@
             <div class="dash-card-body">
               <div class="event-item">
                 <div class="event-date-badge">
-                  <span class="month">Jun</span>
-                  <span class="day">12</span>
-                </div>
-                <div class="event-info">
-                  <h4>Office Hours: Unit Design Q&A</h4>
-                  <p>12:00 PM ET — Virtual (Zoom) — 60 min</p>
-                  <span class="event-tag tag-office-hours">Office Hours</span>
-                </div>
-              </div>
-              <div class="event-item">
-                <div class="event-date-badge">
-                  <span class="month">Jun</span>
-                  <span class="day">26</span>
-                </div>
-                <div class="event-info">
-                  <h4>Masterclass: De-escalation in the Emergency Setting</h4>
-                  <p>1:00 PM ET — Virtual — 90 min + recording</p>
-                  <span class="event-tag tag-education">Masterclass</span>
-                </div>
-              </div>
-              <div class="event-item">
-                <div class="event-date-badge">
                   <span class="month">Jul</span>
-                  <span class="day">10</span>
+                  <span class="day">17</span>
                 </div>
                 <div class="event-info">
-                  <h4>Office Hours: Staffing Models</h4>
-                  <p>12:00 PM ET — Virtual (Zoom) — 60 min</p>
-                  <span class="event-tag tag-office-hours">Office Hours</span>
+                  <h4>Beyond the Screening Tool: CAMS-BI and Modern Suicide Risk Assessment</h4>
+                  <p>1:00 PM ET — Virtual — 90 min — 1.5 CME/CE</p>
+                  <span class="event-tag tag-education">Workshop</span>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-date-badge">
+                  <span class="month">Aug</span>
+                  <span class="day">20</span>
+                </div>
+                <div class="event-info">
+                  <h4>From Call to Calm: 988, the Crisis Continuum, and the Role of EmPATH</h4>
+                  <p>1:00 PM ET — Virtual — 60 min — 1.0 CME/CE</p>
+                  <span class="event-tag tag-webinar">Webinar</span>
+                </div>
+              </div>
+              <div class="event-item">
+                <div class="event-date-badge">
+                  <span class="month">Sep</span>
+                  <span class="day">17</span>
+                </div>
+                <div class="event-info">
+                  <h4>Show Me the Numbers: The Data That Proves EmPATH Value</h4>
+                  <p>1:00 PM ET — Virtual — 90 min — 1.5 CME/CE</p>
+                  <span class="event-tag tag-education">Workshop</span>
                 </div>
               </div>
             </div>
@@ -139,7 +153,7 @@
               <div style="padding:14px 24px; border-bottom:1px solid var(--color-border-light);">
                 <div style="display:flex; align-items:center; gap:8px; margin-bottom:4px;">
                   <strong style="font-size:0.9rem;">New Evidence on 23-Hour Observation Protocols</strong>
-                  <span class="event-tag tag-office-hours" style="margin:0;">Hot</span>
+                  <span class="event-tag tag-education" style="margin:0;">Hot</span>
                 </div>
                 <div style="font-size:0.8rem; color:var(--color-text-light);">Dr. Scott Zeller — 2 hours ago — 12 replies</div>
               </div>
@@ -254,65 +268,61 @@
         </div>
       </div>
 
-      <!-- Resource Library -->
-      <div style="margin-top:32px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
-          <h2 style="font-size:1.25rem;">Resource Library</h2>
-          <a href="#" style="font-size:0.85rem; font-weight:600;">Browse All</a>
+      <!-- CME/CE Credit Tracker -->
+      <div class="dash-card" style="margin-top:32px;">
+        <div class="dash-card-header">
+          <h3>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-3px; margin-right:6px;"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 4 3 6 3s6-1 6-3v-5"/></svg>
+            CME/CE Credit Tracker
+          </h3>
+          <a href="#" style="font-size:0.85rem; font-weight:600;">Download Transcript</a>
         </div>
-        <div class="resource-grid">
-          <div class="resource-card">
-            <div class="resource-icon feature-icon-blue">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <div class="dash-card-body">
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:16px; margin-bottom:24px;">
+            <div style="background:var(--color-bg-alt); border-radius:var(--radius-md); padding:16px; text-align:center;">
+              <div style="font-size:2rem; font-weight:800; color:var(--color-primary-dark);">14.5</div>
+              <div style="font-size:0.78rem; color:var(--color-text-muted); text-transform:uppercase; letter-spacing:0.05em;">Total Credits Earned</div>
             </div>
-            <div>
-              <h4>EmPATH Unit Implementation Checklist</h4>
-              <p>Step-by-step guide for planning and opening a new unit</p>
+            <div style="background:var(--color-bg-alt); border-radius:var(--radius-md); padding:16px; text-align:center;">
+              <div style="font-size:2rem; font-weight:800; color:var(--color-secondary);">8</div>
+              <div style="font-size:0.78rem; color:var(--color-text-muted); text-transform:uppercase; letter-spacing:0.05em;">Events Completed</div>
             </div>
-          </div>
-          <div class="resource-card">
-            <div class="resource-icon feature-icon-coral">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            </div>
-            <div>
-              <h4>De-escalation Protocol Template</h4>
-              <p>Customizable protocol for staff training and reference</p>
+            <div style="background:var(--color-bg-alt); border-radius:var(--radius-md); padding:16px; text-align:center;">
+              <div style="font-size:2rem; font-weight:800; color:var(--color-teal);">3</div>
+              <div style="font-size:0.78rem; color:var(--color-text-muted); text-transform:uppercase; letter-spacing:0.05em;">Certificates Issued</div>
             </div>
           </div>
-          <div class="resource-card">
-            <div class="resource-icon feature-icon-teal">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <div style="font-size:0.85rem; font-weight:600; margin-bottom:12px; color:var(--color-text);">Recent Credits</div>
+          <div style="border-top:1px solid var(--color-border-light);">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 0; border-bottom:1px solid var(--color-border-light);">
+              <div>
+                <div style="font-size:0.88rem; font-weight:600;">De-escalation in the Emergency Setting</div>
+                <div style="font-size:0.78rem; color:var(--color-text-light);">Masterclass — June 26, 2026</div>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:0.92rem; font-weight:700; color:var(--color-primary);">1.5</div>
+                <div style="font-size:0.7rem; color:var(--color-text-light);">CME</div>
+              </div>
             </div>
-            <div>
-              <h4>Financial ROI Calculator</h4>
-              <p>Spreadsheet model for projecting EmPATH unit financial impact</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 0; border-bottom:1px solid var(--color-border-light);">
+              <div>
+                <div style="font-size:0.88rem; font-weight:600;">Reducing Restraint Use: Clinical Strategies</div>
+                <div style="font-size:0.78rem; color:var(--color-text-light);">Webinar — April 2026</div>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:0.92rem; font-weight:700; color:var(--color-primary);">1.0</div>
+                <div style="font-size:0.7rem; color:var(--color-text-light);">CE</div>
+              </div>
             </div>
-          </div>
-          <div class="resource-card">
-            <div class="resource-icon feature-icon-lavender">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            </div>
-            <div>
-              <h4>Space Design Guidelines</h4>
-              <p>Therapeutic environment standards with floor plan examples</p>
-            </div>
-          </div>
-          <div class="resource-card">
-            <div class="resource-icon feature-icon-sage">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            </div>
-            <div>
-              <h4>Outcome Metrics Dashboard Template</h4>
-              <p>Track throughput, restraint rates, and satisfaction scores</p>
-            </div>
-          </div>
-          <div class="resource-card">
-            <div class="resource-icon feature-icon-warm">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-            </div>
-            <div>
-              <h4>Research Bibliography</h4>
-              <p>Curated list of key EmPATH and psychiatric emergency studies</p>
+            <div style="display:flex; justify-content:space-between; align-items:center; padding:12px 0;">
+              <div>
+                <div style="font-size:0.88rem; font-weight:600;">Getting Started with EmPATH: Concept to Opening Day</div>
+                <div style="font-size:0.78rem; color:var(--color-text-light);">Masterclass — May 2026</div>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:0.92rem; font-weight:700; color:var(--color-primary);">1.5</div>
+                <div style="font-size:0.7rem; color:var(--color-text-light);">CME</div>
+              </div>
             </div>
           </div>
         </div>
@@ -328,10 +338,10 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo">
-            <div class="logo-mark">E</div>
+            <div class="logo-mark"><img src="images/empath-logo.png" alt="EmPATH"></div>
             EmPATH <span>Community</span>
           </a>
-          <p>A membership community for psychiatric emergency care professionals, powered by Inflect Health and the EmPATH Consulting team.</p>
+          <p>A membership community for behavioral health emergency professionals — from EmPATH units and emergency departments to crisis stabilization programs. Powered by EmPATH Consulting.</p>
         </div>
         <div class="footer-col">
           <h4>Platform</h4>
@@ -363,12 +373,15 @@
       <div class="footer-bottom">
         <span>&copy; 2026 EmPATH Consulting. All rights reserved.</span>
         <div class="footer-powered">
-          Powered by <strong style="color:rgba(255,255,255,0.6)">Inflect Health</strong>
+          Powered by <strong style="color:rgba(255,255,255,0.6)">EmPATH Consulting</strong>
         </div>
       </div>
     </div>
   </footer>
 
   <script src="js/app.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
 </body>
 </html>

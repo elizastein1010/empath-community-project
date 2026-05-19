@@ -1,5 +1,9 @@
 {
+  "name": "empath-community",
+  "version": "1.0.0",
+  "private": true,
   "dependencies": {
-    "sharp": "^0.34.5"
+    "@supabase/supabase-js": "^2.45.0",
+    "stripe": "^14.0.0"
   }
 }
